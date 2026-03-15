@@ -1,0 +1,63 @@
+{
+  "slug": "plugin-games-omok",
+  "packageName": "@phantasy/plugin-games-omok",
+  "displayName": "Games Omok",
+  "description": "Omok/Gomoku game plugin for Phantasy companions.",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "category": "games",
+  "tags": [
+    "omok",
+    "gomoku",
+    "games",
+    "companion"
+  ],
+  "permissions": [],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-games-omok",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "scaffold-package",
+  "phase": "scaffold-only",
+  "repoExists": true,
+  "npmPublished": false,
+  "phantasy": {
+    "displayName": "Games Omok",
+    "category": "games",
+    "tags": [
+      "omok",
+      "gomoku",
+      "games",
+      "companion"
+    ],
+    "workspace": "character",
+    "extensionKind": "behavior",
+    "permissions": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "games-omok",
+      "label": "Games Omok",
+      "section": "character",
+      "workspace": "character",
+      "kind": "generic",
+      "keywords": [
+        "omok",
+        "gomoku",
+        "games",
+        "companion"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-15T15:23:37.100Z"
+}

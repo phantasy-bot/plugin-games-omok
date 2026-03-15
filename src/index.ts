@@ -1,27 +1,42 @@
-import { BasePlugin, PluginManifest, PluginTool } from "@phantasy/core";
+import { BasePlugin, type PluginTool } from "@phantasy/agent/plugins";
 
-export class UgamesUomokPlugin extends BasePlugin {
-  readonly name = "games-omok";
-  readonly version = "1.0.0";
+export class GamesOmokPlugin extends BasePlugin {
+  name = "games-omok";
+  version = "2.0.0";
+  description = "Omok/Gomoku game plugin for Phantasy companions.";
 
-  getManifest(): PluginManifest {
-    return {
-      name: this.name,
-      version: this.version,
-      description: "games-omok plugin for Phantasy",
-      author: "Phantasy",
-      license: "BUSL-1.1",
-      repository: "https://github.com/phantasy-bot/plugin-games-omok",
-    };
-  }
+  protected displayName = "Games Omok";
+  protected category = "games";
+  protected tags = ["omok","gomoku","games","companion"];
+  protected permissions = [];
+  protected workspace = "character" as const;
+  protected extensionKind = "behavior" as const;
+  protected adminSurface =   {
+    "tabId": "games-omok",
+    "label": "Games Omok",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "omok",
+      "gomoku",
+      "games",
+      "companion"
+    ]
+  } as const;
+  protected configSchema =   {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  };
 
   getTools(): PluginTool[] {
     return [];
   }
-
-  async initialize(): Promise<void> {
-    console.log("[UgamesUomokPlugin] Initialized");
-  }
 }
 
-export default UgamesUomokPlugin;
+export default GamesOmokPlugin;

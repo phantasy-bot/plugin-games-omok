@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-games-omok",
+  "version": "2.0.0",
+  "description": "Omok/Gomoku game plugin for Phantasy companions.",
+  "displayName": "Games Omok",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "adminSurface": {
+    "tabId": "games-omok",
+    "label": "Games Omok",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "omok",
+      "gomoku",
+      "games",
+      "companion"
+    ]
+  }
+}
